@@ -2,6 +2,7 @@
 
 * [[Home]]
 * [[Features & UI Guide|Features-and-UI]]
+* [[Addon Integrations|Addon-Integrations]]
 * [[How P2P Sync Works|How-P2P-Sync-Works]]
 * [[Settings & Commands|Settings-and-Commands]]
 * [[Public Lua API|Public-Lua-API]]

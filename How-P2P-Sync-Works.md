@@ -10,7 +10,7 @@ Whenever you ride a boat, zeppelin, airship, or the Deeprun Tram, Voyager calibr
 - **Guild (`GUILD`)** — Instant, storm-free sharing (`k=1` echo suppression) with guildmates.
 - **Party / Raid / Instance (`PARTY`, `RAID`, `INSTANCE_CHAT`)** — Shares fresh timings with your group.
 - **Battle.net Friends (`BNSendGameData`)** — Bridges fresh schedules across layers and factions with online Battle.net friends (strictly isolated by realm ruleset: Normal / PvP / RP / HC).
-- **Nearby Players (`YELL` Addon Channel)** — Invisible proximity gossip in cities and harbors so even unguilded players and different guilds benefit from each other's rides.
+- **Nearby Players (`YELL` Addon Channel)** — Invisible proximity gossip in cities and harbors so even unguilded players and different guilds benefit from each other's rides. *(Can be turned off independently in **Settings → P2P Sync & Compatibility → Public Proximity Sync (YELL)** while keeping Guild, Party/Raid, and Battle.net sync active.)*
 
 ### Safety, Privacy & Zero Lag
 - **Zero Chat Output:** All communication uses hidden WoW addon message prefixes — nothing is ever printed in public chat.
@@ -29,7 +29,8 @@ Even if you are the only Voyager user in your guild, Voyager also **passively li
 
 1. **Polestar (`PolestarT1`)** — Guild, Party, and Raid broadcasts.
 2. **Guild Ledger: Forever (`GLF2` `TRANSIT_SIGHT`)** — Guild broadcasts.
+3. **DockWatch2** *(Low-Trust **Tier 3**, never relayed into `VYF1`)* — Same-realm departure reports harvested passively. A single report acts only as a tentative estimate on empty routes; **2+ independent witnesses** cross-corroborate within a `±5s` phase tolerance before being treated as reliable.
 
-Any fresh schedule picked up from guildmates or party members running Polestar or Guild Ledger immediately updates your Voyager timetable and feeds into Voyager's own `VYF1` mesh.
+Any fresh schedule picked up from Polestar or Guild Ledger immediately updates your Voyager timetable and feeds into Voyager's own `VYF1` mesh.
 
-*(Both Voyager P2P Sync and Passive External Sync can be disabled independently in Settings → P2P Sync & Compatibility if you prefer strictly local-only mode.)*
+*(Voyager P2P Sync, Public Proximity `YELL` Sync, and Passive External Sync can all be toggled independently in **Settings → P2P Sync & Compatibility** if you prefer guild-only or strictly local-only mode.)*
